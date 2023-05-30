@@ -1,2 +1,2 @@
-The **CPIM** stand for Contact Process (**CP**) Ising Model (**IM**). The idea is to merge both models in a fair fashion in order to model the Spatial Biology of an Ising-like genetic network expressed in a quasi-2D colony of bacteria growing on an agar surface.
+The **CPIM** stand for Contact Process (**CP**) Ising Model (**IM**). The idea is to merge both models in a fair fashion in order to model the spatial biology of an Ising-like genetic network expressed in a quasi-2D colony of bacteria growing on an agar surface.
  
