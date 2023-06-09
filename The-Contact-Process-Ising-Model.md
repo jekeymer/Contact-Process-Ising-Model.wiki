@@ -1,6 +1,6 @@
 # The Contact Process Ising Model App
 
-![Contact Process Ising Model App](https://github.com/jekeymer/Contact-Process-Ising-Model/blob/master/contact_2.png)
+![Contact Process Ising Model App](https://github.com/jekeymer/Contact-Process-Ising-Model/blob/main/cpim.png)
 
 
 
