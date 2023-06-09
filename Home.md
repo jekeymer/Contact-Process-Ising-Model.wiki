@@ -10,7 +10,7 @@ https://github.com/jekeymer/Contact-Process
 
 and the Ising Model (**IM**)
 
-https://en.wikipedia.org/wiki/Ising_model)
+https://en.wikipedia.org/wiki/Ising_model
 
 together in a combined model. The basic idea is to merge both models in a fair fashion in order to model the spatial biology of an Ising-like genetic network expressed in a quasi-2D colony of bacteria growing on a surface of solid agar. The genetic network consist of a bi-stable genetic system of reporter genes (RFP vs GFP) coupled by auto-inducer molecules (HSLs) 
 
