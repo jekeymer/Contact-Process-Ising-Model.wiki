@@ -3,7 +3,7 @@
 ![Contact Process Ising Model App](https://github.com/jekeymer/Contact-Process-Ising-Model/blob/main/cpim.png)
 
 
- The Contact Process Ising Model (CPIM) picks up on the Contact Process (**CP**)
+ The Contact Process Ising Model (**CPIM**) picks up on the Contact Process (**CP**)
 
 https://github.com/jekeymer/Contact-Process/wiki 
 as a model of 2D spatial growth and mix it to the Ising Model (**IM**), a model for the magnetic interaction.
@@ -14,7 +14,7 @@ https://github.com/jekeymer/Contact-Process
 together with the Ising Model (IM)
 
 https://en.wikipedia.org/wiki/Ising_model
-Even thoughh Metropolis and Gillespie are not fully compatible, here we experiment with the idea of using both together. Two versions are tested: Full Gillespie and Partial Gillespie.
+Even thoughh Metropolis and Gillespie are not fully compatible, here we experiment with the idea of using both together. **Two versions** are tested: **Full Gillespie** and **Partial Gillespie**.
 
 The basic idea is to merge both models in order to model the spatial biology of an Ising-like (synthetic) genetic network expressed in a quasi-2D colony of bacteria growing on a surface of solid agar.
 
