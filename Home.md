@@ -30,13 +30,13 @@ This is a fundamental requirement as there are Lattice states with two possible 
 
 Lattice states are:
 
-0: vacancy, representing empty sites suitable for colonization by its neighbors (plotted in black) 
+**0**: **vacancy**, representing empty sites suitable for colonization by its neighbors (plotted in black) 
 
-2: undifferentiated state (plotted in white) 
+**2**: **undifferentiated** state (plotted in white) 
 
--1: spin down, representing a site expressing one reporter gene (plotted in green) 
+**-1**: **spin down**, representing a site expressing the **GFP** (Green Fluorescent Protein) reporter gene (plotted in green) 
 
-+1: spin up, representing a site expressing the other reporter (plotted in magenta)
+**+1**: **spin up**, representing a site expressing the **RFP** (Red Fluorescent Protein) reporter (plotted in magenta)
 Occupied sites can be in states: {-1,2,+1}. Transformations of these states can occur due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of **states** of the process **{0, -1, +1, 2}**.
 
 METROPOLIS vs GILLESPIE
