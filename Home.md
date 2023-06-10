@@ -31,9 +31,14 @@ Of these only differentiation is commensurable as it does represent a rate. Metr
 
 Occupied sites (states: -1,2,+1) can have spin flips or differentiation reactions together with particle death reactions. 
 
-So we use only Gillespie (version **Partial Gillespie**) for the differentiation reaction function **update_lattice_2** For the spin flip, we only do it if the cell survives the time step. Thus no Gillespie.
+So we use only Gillespie (version **Partial Gillespie**) for the differentiation reaction in  function **update_lattice_2**.
 
-To compare (version **full Gillespie**) what happens otherwise, we use Gillespie for flips and see that the Metropolis Algorithm is not compatible with Gillespie as it is not suppose to represent rates. We see then (if ran) it affects the contact process death rate in an artificial fashion. For this test we made the function: **update_lattice_1**
+For the spin flips, we only do it (ran Metropolis) if the site survives the CP Monte Carlo step. Thus no Gillespie is used here!
+
+
+To compare (version **full Gillespie**) what happens otherwise, in the case we do use Gillespie for spin flips and see that the Metropolis Algorithm is not compatible with Gillespie as it is not suppose to represent rates. 
+We see that (if ran) it affects the contact process death rate in an artificial fashion. 
+For this test we made the function: **update_lattice_1** which incorporates Gillespie in all the reactions even though not being compatible.
 
 In the Gillespie algorithm we use 2 random numbers. The first one is used to decide which one of the competing reactions might take place. Then, a second random number is used to decide if the chosen reaction, indeed take place (or not). This way, the Poisson process is respected and probabilities are well defined.
 
