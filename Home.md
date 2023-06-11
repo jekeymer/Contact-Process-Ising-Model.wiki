@@ -1,6 +1,6 @@
 # The Contact Process Ising Model App
 
-![Contact Process Ising Model App](https://github.com/jekeymer/Contact-Process-Ising-Model/blob/main/cpim.png)
+![Contact Process Ising Model App](https://github.com/jekeymer/Contact-Process-Ising-Model/blob/main/cpim2.png)
 
 
  The Contact Process Ising Model (**CPIM**) picks up on the Contact Process (**CP**)
