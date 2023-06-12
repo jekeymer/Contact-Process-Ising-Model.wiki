@@ -7,12 +7,13 @@ The Contact Process Ising Model (**CPIM**) picks up on the Contact Process (**CP
 https://github.com/jekeymer/Contact-Process/wiki 
 as a model of 2D spatial growth and mix it to the Ising Model (**IM**), a model for the magnetic interaction.
 
-The letters CPIM stand for Contact Process (CP)
+The letters **CPIM stand for** Contact Process (CP)
 
-https://github.com/jekeymer/Contact-Process
+       https://github.com/jekeymer/Contact-Process
+
 together with the Ising Model (IM)
 
-https://en.wikipedia.org/wiki/Ising_model
+       https://en.wikipedia.org/wiki/Ising_model
 
 
 The basic idea is to merge both models in order to model the spatial biology of an Ising-like (synthetic) genetic network expressed in a quasi-2D colony of bacteria growing on a surface of solid agar.
