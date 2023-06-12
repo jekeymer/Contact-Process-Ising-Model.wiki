@@ -58,7 +58,7 @@ Notice that as cells are macroscopic object, **we separate two different time-sc
 **-1**: **spin down**, representing a site expressing the **GFP** (Green Fluorescent Protein) reporter gene (plotted in green) 
 
 **+1**: **spin up**, representing a site expressing the **RFP** (Red Fluorescent Protein) reporter (plotted in magenta)
-Occupied sites can be in states: {-1,2,+1}. Transformations of these states can occur due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of **states** of the process **{0, -1, +1, 2}**.
+
 
 Occupied sites can be in states: {-1,2,+1}. Transformations of these states can ocurr due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of **states** of the process is **{0, -1, +1, 2}**.
 
