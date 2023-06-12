@@ -75,7 +75,7 @@ Notice that Metropolis is not suppose to represent true rates. It is only meant 
 **COMPILE**
 
 To compile the code just type:
-	  make
+	  **make**
 
 or use gcc and the Gtk configuration tool by typing:
 
