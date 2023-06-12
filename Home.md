@@ -17,10 +17,10 @@ https://en.wikipedia.org/wiki/Ising_model
 
 The basic idea is to merge both models in order to model the spatial biology of an Ising-like (synthetic) genetic network expressed in a quasi-2D colony of bacteria growing on a surface of solid agar.
 
-The genetic network consist of a bi-stable genetic system (switch) of two reporter genes (RFP vs GFP) which are spatially coupled by diffusive auto-inducer molecules (HSLs) which act as quoromones (hormones)as they are know from the biology of quorum sensing.
+**The genetic network** we are interested in modelling consist of a 
+**bi-stable genetic switch** which consists of two reporter genes (RFP vs GFP) which are spatially **coupled by diffusive auto-inducer molecules** (HSLs) which act as quoromones (hormones) as they are know from the biology of quorum sensing.
 
-https://en.wikipedia.org/wiki/Quorum_sensing
-
+	https://en.wikipedia.org/wiki/Quorum_sensing
 
 
 The Contact Process Ising Model (CPIM) picks up on the Contact Process (CP)
@@ -47,11 +47,6 @@ Notice that as cells are macroscopic object, **we separate two different time-sc
 **(i)** one is the scale of the full cell, which undergoes birth, death, colonization process. We model this by the CP. 
 
 **(ii)** another scale is the scale of chemical reactions withing living cells. These reactions are only considered possible as long as the cell is alive. That is it survives the Monte Carlo step of the CP. Thus, spin flips of the IM & differentiation (gentic induction) only take place once a cell survive. 
-
-**The genetic network** we are interested in modelling consist of a 
-**bi-stable genetic switch** which consists of two reporter genes (RFP vs GFP) which are spatially **coupled by diffusive auto-inducer molecules** (HSLs) which act as quoromones (hormones) as they are know from the biology of quorum sensing.
-
-	https://en.wikipedia.org/wiki/Quorum_sensing
 
 
 **Lattice states** of the model are:
