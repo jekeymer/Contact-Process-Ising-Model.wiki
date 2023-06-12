@@ -17,7 +17,7 @@ https://en.wikipedia.org/wiki/Ising_model
 
 The basic idea is to merge both models in order to model the spatial biology of an Ising-like (synthetic) genetic network expressed in a quasi-2D colony of bacteria growing on a surface of solid agar.
 
-**The genetic network** we are interested in modelling consist of a 
+**The genetic network** we are interested in modelling is made of a 
 **bi-stable genetic switch** which consists of two reporter genes (RFP vs GFP) which are spatially **coupled by diffusive auto-inducer molecules** (HSLs) which act as quoromones (hormones) as they are know from the biology of quorum sensing.
 
 	https://en.wikipedia.org/wiki/Quorum_sensing
