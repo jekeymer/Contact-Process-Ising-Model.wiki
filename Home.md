@@ -52,7 +52,7 @@ The genetic network we are interested in modelling consist of a bi-stable geneti
 	https://en.wikipedia.org/wiki/Quorum_sensing
 
 
-Lattice states are:
+**Lattice states** of the model are:
 
 **0**: **vacancy**, representing empty sites suitable for colonization by its neighbors (plotted in black) 
 
@@ -63,7 +63,7 @@ Lattice states are:
 **+1**: **spin up**, representing a site expressing the **RFP** (Red Fluorescent Protein) reporter (plotted in magenta)
 Occupied sites can be in states: {-1,2,+1}. Transformations of these states can occur due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of **states** of the process **{0, -1, +1, 2}**.
 
-Occupied sites can be in states: {-1,2,+1}. Transformations of these states can ocurr due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of states of the process {0, -1, +1, 2}.
+Occupied sites can be in states: {-1,2,+1}. Transformations of these states can ocurr due to spin flip or differentiation reactions. Birth and death process lead to colonization together with particle death reactions which are incorporated in the Contact process. Thus the full system of **states** of the process **{0, -1, +1, 2}**.
 
 
 For the spin flips, we only ran the Metropolis algorithm only if the site visited survives the CP Monte Carlo step. 
@@ -72,7 +72,7 @@ For the spin flips, we only ran the Metropolis algorithm only if the site visite
 
 Notice that Metropolis is not suppose to represent true rates. It is only meant to draw configurations consistent with the ensamble average defined by the Isin Model's statistical mechanics. As the temporal scale of gene induction is assumed to be bigger than birth death process we mantain the Metropolis algorithm to trigger spin flips presenting genetic induction.
 
-COMPILE
+**COMPILE**
 
 To compile the code just type:
 	  make
